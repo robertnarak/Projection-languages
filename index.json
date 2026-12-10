@@ -4,101 +4,111 @@
    "code": "am",
    "name": "Amharic",
    "nativeName": "አማርኛ",
-   "version": 1,
+   "version": 2,
    "rtl": false,
    "status": "draft",
-   "size": 24964,
-   "sha256": "94e0cd7c45013266fe97136f972996c84b6ea007afe6eee92ec40d463cb59e0b"
+   "size": 193744,
+   "sha256": "9e8ccfcc6f484e8ab00a3272b7d1cfd9156b8421ea7e9944f34de40bd3a0ec43"
   },
   {
    "code": "ar",
    "name": "Arabic",
    "nativeName": "العربية",
-   "version": 1,
+   "version": 2,
    "rtl": true,
    "status": "draft",
-   "size": 23008,
-   "sha256": "05a2060d2698456422599c3104fd0d5036e7ef69456bbea37d53c58b64e07d2e"
+   "size": 186073,
+   "sha256": "b092731e36984de0605c407ca364af61b570b47f04a45c3a3f9700983f2da9b0"
   },
   {
    "code": "zh-Hans",
    "name": "Chinese (Simplified)",
    "nativeName": "简体中文",
-   "version": 1,
+   "version": 2,
    "rtl": false,
    "status": "draft",
-   "size": 19066,
-   "sha256": "719a242a02c5427341e24824eb507ef46075dad1f3d679d2d72495c9d3d8fadd"
+   "size": 147126,
+   "sha256": "3f88fe694e1d1954f8bbd3ef6d9eb831c8482d0eb7f768562c636ea2ece52e4d"
   },
   {
    "code": "fr",
    "name": "French",
    "nativeName": "Français",
-   "version": 1,
+   "version": 2,
    "rtl": false,
    "status": "draft",
-   "size": 20514,
-   "sha256": "6e5c869bde244d8bfabbc3f42977eed171955166ab37fd39fdc9aedefe36a31b"
+   "size": 165003,
+   "sha256": "1581a94dc21c1e4c0a71b28ffff7f00be37e0b6c1d5262581e6c96375e23b7e4"
   },
   {
    "code": "hi",
    "name": "Hindi",
    "nativeName": "हिन्दी",
-   "version": 1,
+   "version": 2,
    "rtl": false,
    "status": "draft",
-   "size": 31112,
-   "sha256": "a840539d4de19e22330e12e5d3bc4ba6d5344166ac78de00b330cc0263df41ad"
+   "size": 248876,
+   "sha256": "5a22911ecf7defe28fc079150fdb365c3d5a1f22a11dd24827807d708caad2b5"
   },
   {
    "code": "id",
    "name": "Indonesian",
    "nativeName": "Bahasa Indonesia",
-   "version": 1,
+   "version": 2,
    "rtl": false,
    "status": "draft",
-   "size": 19000,
-   "sha256": "c09c7fdf0b8d42e1e6151c0d50d5aa24ef8386d0fa6f54e485e39e0b25aa7e45"
+   "size": 153888,
+   "sha256": "405f648f8f71614e3a60d2fb9e725b96598b1340a635e89f3dd0a56ef9ed4030"
   },
   {
    "code": "ko",
    "name": "Korean",
    "nativeName": "한국어",
-   "version": 1,
+   "version": 2,
    "rtl": false,
    "status": "draft",
-   "size": 60249,
-   "sha256": "9d84bbdd41e227c5531df18097e4cceb64a1d4293e40d96f2b5b3fcf3af13086"
+   "size": 167203,
+   "sha256": "fce8a2854ac4dca90543b8e76a001976d7c4a86c0966d930fde97b3bdc9ff90f"
   },
   {
    "code": "pt-BR",
    "name": "Portuguese (Brazil)",
    "nativeName": "Português (Brasil)",
+   "version": 2,
+   "rtl": false,
+   "status": "draft",
+   "size": 159538,
+   "sha256": "34bcd1d7760466e1fefe790cc5e9a84894e3dbf9e283086fa38f32f956b7cd0e"
+  },
+  {
+   "code": "ru",
+   "name": "Russian",
+   "nativeName": "Русский",
    "version": 1,
    "rtl": false,
    "status": "draft",
-   "size": 19798,
-   "sha256": "b8aa104500112be715d0b31dad5a0dfd4fdca35db2feb00cb7aa9b7031be15ee"
+   "size": 209792,
+   "sha256": "c5cc4676d89daba6174dd32ec54fc16cf234e7b04e52f0e482c8b9b59a639073"
   },
   {
    "code": "es",
    "name": "Spanish",
    "nativeName": "Español",
-   "version": 1,
+   "version": 2,
    "rtl": false,
    "status": "draft",
-   "size": 20180,
-   "sha256": "e563c62913f1559a229c407277c09c120bc6923345e271256db8d6434cd1c016"
+   "size": 161913,
+   "sha256": "eaa5fe463fa2d6ec72eded304d382d5735ba24e5e54bcdc78530dadf02eda8ac"
   },
   {
    "code": "sw",
    "name": "Swahili",
    "nativeName": "Kiswahili",
-   "version": 1,
+   "version": 2,
    "rtl": false,
    "status": "draft",
-   "size": 19585,
-   "sha256": "ad9bed57683eb58d34202f61d64339ebd1b0ab991cd3667359b19d89701658ac"
+   "size": 160207,
+   "sha256": "cf29351e2f40bc21a09461da735f8776fdfc62bcbc22c9d5ef1926e28c76ff9a"
   }
  ]
 }
