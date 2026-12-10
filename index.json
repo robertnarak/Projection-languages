@@ -1,0 +1,104 @@
+{
+ "languages": [
+  {
+   "code": "am",
+   "name": "Amharic",
+   "nativeName": "አማርኛ",
+   "version": 1,
+   "rtl": false,
+   "status": "draft",
+   "size": 24964,
+   "sha256": "94e0cd7c45013266fe97136f972996c84b6ea007afe6eee92ec40d463cb59e0b"
+  },
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "nativeName": "العربية",
+   "version": 1,
+   "rtl": true,
+   "status": "draft",
+   "size": 23008,
+   "sha256": "05a2060d2698456422599c3104fd0d5036e7ef69456bbea37d53c58b64e07d2e"
+  },
+  {
+   "code": "zh-Hans",
+   "name": "Chinese (Simplified)",
+   "nativeName": "简体中文",
+   "version": 1,
+   "rtl": false,
+   "status": "draft",
+   "size": 19066,
+   "sha256": "719a242a02c5427341e24824eb507ef46075dad1f3d679d2d72495c9d3d8fadd"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "nativeName": "Français",
+   "version": 1,
+   "rtl": false,
+   "status": "draft",
+   "size": 20514,
+   "sha256": "6e5c869bde244d8bfabbc3f42977eed171955166ab37fd39fdc9aedefe36a31b"
+  },
+  {
+   "code": "hi",
+   "name": "Hindi",
+   "nativeName": "हिन्दी",
+   "version": 1,
+   "rtl": false,
+   "status": "draft",
+   "size": 31112,
+   "sha256": "a840539d4de19e22330e12e5d3bc4ba6d5344166ac78de00b330cc0263df41ad"
+  },
+  {
+   "code": "id",
+   "name": "Indonesian",
+   "nativeName": "Bahasa Indonesia",
+   "version": 1,
+   "rtl": false,
+   "status": "draft",
+   "size": 19000,
+   "sha256": "c09c7fdf0b8d42e1e6151c0d50d5aa24ef8386d0fa6f54e485e39e0b25aa7e45"
+  },
+  {
+   "code": "ko",
+   "name": "Korean",
+   "nativeName": "한국어",
+   "version": 1,
+   "rtl": false,
+   "status": "draft",
+   "size": 60249,
+   "sha256": "9d84bbdd41e227c5531df18097e4cceb64a1d4293e40d96f2b5b3fcf3af13086"
+  },
+  {
+   "code": "pt-BR",
+   "name": "Portuguese (Brazil)",
+   "nativeName": "Português (Brasil)",
+   "version": 1,
+   "rtl": false,
+   "status": "draft",
+   "size": 19798,
+   "sha256": "b8aa104500112be715d0b31dad5a0dfd4fdca35db2feb00cb7aa9b7031be15ee"
+  },
+  {
+   "code": "es",
+   "name": "Spanish",
+   "nativeName": "Español",
+   "version": 1,
+   "rtl": false,
+   "status": "draft",
+   "size": 20180,
+   "sha256": "e563c62913f1559a229c407277c09c120bc6923345e271256db8d6434cd1c016"
+  },
+  {
+   "code": "sw",
+   "name": "Swahili",
+   "nativeName": "Kiswahili",
+   "version": 1,
+   "rtl": false,
+   "status": "draft",
+   "size": 19585,
+   "sha256": "ad9bed57683eb58d34202f61d64339ebd1b0ab991cd3667359b19d89701658ac"
+  }
+ ]
+}
