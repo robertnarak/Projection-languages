@@ -64,11 +64,11 @@
    "code": "ko",
    "name": "Korean",
    "nativeName": "한국어",
-   "version": 2,
+   "version": 3,
    "rtl": false,
    "status": "draft",
-   "size": 167203,
-   "sha256": "fce8a2854ac4dca90543b8e76a001976d7c4a86c0966d930fde97b3bdc9ff90f"
+   "size": 167111,
+   "sha256": "f20ded0ed1bf0436955f029c53846b7a20279283b400d6211cef6cd7a45509fb"
   },
   {
    "code": "pt-BR",
